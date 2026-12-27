@@ -1,7 +1,7 @@
 import numpy as np
 import pandas as pd
 
-df = pd.read_csv(r"E:\sem 3rd\countries.csv")
+df = pd.read_csv("Countries.csv")
 print(df)
 
 
