@@ -2,14 +2,14 @@ import numpy as np
 import pandas as pd
 
 df = pd.read_csv(r"E:\sem 3rd\countries.csv")
-# print(df)
+print(df)
 
 
 # getting the name of the country with the highest population
-# print(df[df["population"] == df["population"].max()][["country", "population"]])
+print(df[df["population"] == df["population"].max()][["country", "population"]])
 
 
-# getting the name of the cpountry with the lowest population
+# getting the name of the country with the lowest population
 print(df[df["population"] == df["population"].min()][["country", "population"]])
 
 # country with the highest democratic score
